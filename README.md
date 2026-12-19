@@ -1,2 +1,2 @@
 # solid-software-design-principles-java
-Curso Solid pluralsight - by Dan Geabunea
+Following Solid course by Dan Geabunea on Pluralsight.

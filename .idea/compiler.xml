@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="hr (2)" />
+        <module name="hr (3)" />
+        <module name="hr (1)" />
+        <module name="hr (6)" />
+        <module name="hr (7)" />
+        <module name="hr" />
+        <module name="hr (4)" />
+        <module name="hr (5)" />
+        <module name="hr (8)" />
+        <module name="hr (9)" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/03/demos/srp/before/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/03/demos/srp/refactored/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/04/demos/before/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/04/demos/refactored/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/05/demos/before/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/05/demos/refactored/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/06/demos/before/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/06/demos/refactored/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/07/demos/before/GlobomanticsHR/pom.xml" />
+        <option value="$PROJECT_DIR$/07/demos/refactored/GlobomanticsHR/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
